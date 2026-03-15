@@ -5,11 +5,18 @@
     <vendor>virenkeswani</vendor>
 
     <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.java</depends>
 
     <resource-bundle>messages.MyBundle</resource-bundle>
 
     <extensions defaultExtensionNs="com.intellij">
-        <toolWindow factoryClass="com.github.virenkeswani.codescraper.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
+<!--        <toolWindow factoryClass="com.github.virenkeswani.codescraper.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>-->
+        <toolWindow
+                id="CodeScraper"
+                anchor="right"
+                factoryClass="com.github.virenkeswani.codescraper.ui.CodeScraperToolWindowFactory"
+        />
         <postStartupActivity implementation="com.github.virenkeswani.codescraper.startup.MyProjectActivity" />
     </extensions>
+
 </idea-plugin>
